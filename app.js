@@ -45,6 +45,7 @@
 
     const config = window.OMNIEDITOR_SITE_CONFIG || {};
     const selector = byId("platform-select");
+    const releaseButton = byId("release-button");
     // Keep an explicit platform choice: browser user agents do not reliably reveal CPU architecture.
 
     function selectedReleaseUrl() {
@@ -58,18 +59,20 @@
         } catch { return null; }
     }
     function updateReleaseState() {
-        const available = Boolean(selectedReleaseUrl());
-        byId("release-button-label").textContent = available ? "下载 OmniEditor" : "查看发布状态";
-        byId("release-note").textContent = available ? (config.version ? "版本 " + config.version + " · " : "") + selector.selectedOptions[0].textContent : "OmniEditor 桌面安装包暂未公开下载。";
+        const url = selectedReleaseUrl();
+        releaseButton.href = url || "#release-dialog";
+        byId("release-button-label").textContent = url ? "下载 OmniEditor" : "查看发布状态";
+        const bytes = config.sizes?.[selector.value];
+        const size = Number.isSafeInteger(bytes) && bytes > 0 ? (bytes / 1000000).toFixed(1) + " MB" : "";
+        byId("release-note").textContent = url
+            ? [config.version, selector.selectedOptions[0].textContent, size].filter(Boolean).join(" · ")
+            : "该平台的下载地址尚未发布。";
     }
     selector.addEventListener("change", updateReleaseState);
     const dialog = byId("release-dialog");
-    byId("release-button").addEventListener("click", () => {
-        const url = selectedReleaseUrl();
-        if (url) {
-            window.open(url, "_blank", "noopener,noreferrer");
-            return;
-        }
+    releaseButton.addEventListener("click", (event) => {
+        if (selectedReleaseUrl()) return;
+        event.preventDefault();
         byId("dialog-platform").textContent = selector.selectedOptions[0].textContent;
         dialog.showModal();
     });
