@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark light">
+    <meta name="description" content="OmniEditor，面向科研与生物信息学的桌面文本编辑器。支持本地与 SSH 远程编辑、大文件、超长行、压缩文件和 Markdown 预览。">
+    <meta name="theme-color" content="#1b1d20">
+    <title>OmniEditor — 大文件，也能从容编辑</title>
+    <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./site-config.js" defer></script>
+    <script src="./app.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+        <div class="shell header-inner">
+            <a class="brand" href="#" aria-label="OmniEditor 首页"><img src="./assets/mark.svg" alt="" width="31" height="31"><span>Omni<span class="brand-light">Editor</span><span class="brand-dot">.</span></span></a>
+            <nav aria-label="主导航" class="main-nav">
+                <a href="#features">功能</a><a href="#workflow">工作流</a><a href="#guide">快速开始</a>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="切换为浅色主题" title="切换主题"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+                <a class="nav-download" href="#download">下载 <span aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+    </header>
+    <main id="main">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="shell hero-copy">
+                <p class="eyebrow"><span class="tiny-line"></span> 为科研与生物信息学而设计</p>
+                <h1 id="hero-title">大文件，也能<span class="accent">从容编辑。</span></h1>
+                <p class="hero-description">从本地脚本到远程数据，让查看、编辑与探索更连贯。<br class="desktop-break">一个熟悉的工作区，容纳你的日常研究。</p>
+                <div class="hero-actions"><a class="button button-primary" href="#download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4"/></svg>获取 OmniEditor</a><a class="text-link" href="#showcase">查看软件截图 <span aria-hidden="true">→</span></a></div>
+                <p class="platform-line">Windows <span>·</span> macOS <span>·</span> Linux</p>
+            </div>
+            <section class="shell showcase" id="showcase" aria-labelledby="screenshots-title">
+                <h2 id="screenshots-title">Windows 独立版截图</h2>
+                <div id="screenshot-tabs" class="screenshot-tabs" role="tablist" aria-label="选择软件截图" hidden>
+                    <button id="tab-local" type="button" role="tab" aria-selected="true" aria-controls="shot-local">本地编辑</button>
+                    <button id="tab-remote" type="button" role="tab" aria-selected="false" aria-controls="shot-remote" tabindex="-1">SSH 连接</button>
+                    <button id="tab-compressed" type="button" role="tab" aria-selected="false" aria-controls="shot-compressed" tabindex="-1">压缩文件</button>
+                    <button id="tab-markdown" type="button" role="tab" aria-selected="false" aria-controls="shot-markdown" tabindex="-1">Markdown</button>
+                </div>
+                <div id="shot-local" role="tabpanel" aria-labelledby="tab-local">
+                    <figure class="screenshot-panel">
+                        <a href="./assets/screenshots/local.png" aria-label="查看本地编辑截图原图">
+                            <img src="./assets/screenshots/local.png" width="1106" height="627" alt="coverage_summary.py 的脚本语法高亮">
+                        </a>
+                        <figcaption>在本地工作区编辑 Python 脚本。工具栏显示编辑字体，底部状态栏显示行列位置。 <a href="./assets/screenshots/local.png">查看原图</a></figcaption>
+                    </figure>
+                </div>
+                <div id="shot-remote" role="tabpanel" aria-labelledby="tab-remote">
+                    <figure class="screenshot-panel">
+                        <a href="./assets/screenshots/remote.png" aria-label="查看 SSH 连接截图原图">
+                            <img src="./assets/screenshots/remote.png" width="850" height="690" alt="新建远程服务器窗口，含地址、端口和身份验证字段">
+                        </a>
+                        <figcaption>新建 SSH 连接时，在此填写服务器地址、端口、账号和认证方式。 <a href="./assets/screenshots/remote.png">查看原图</a></figcaption>
+                    </figure>
+                </div>
+                <div id="shot-compressed" role="tabpanel" aria-labelledby="tab-compressed">
+                    <figure class="screenshot-panel">
+                        <a href="./assets/screenshots/compressed.png" aria-label="查看压缩文件截图原图">
+                            <img src="./assets/screenshots/compressed.png" width="1106" height="627" alt="variants.vcf[GZIP] 标签中的 VCF 表头和数据行">
+                        </a>
+                        <figcaption>打开 variants.vcf.gz 后，文件标签标出 GZIP 格式，正文显示 VCF 表头和记录。 <a href="./assets/screenshots/compressed.png">查看原图</a></figcaption>
+                    </figure>
+                </div>
+                <div id="shot-markdown" role="tabpanel" aria-labelledby="tab-markdown">
+                    <figure class="screenshot-panel">
+                        <a href="./assets/screenshots/markdown.png" aria-label="查看 Markdown 截图原图">
+                            <img src="./assets/screenshots/markdown.png" width="1106" height="627" alt="Markdown 源码与当前页表格预览并排显示">
+                        </a>
+                        <figcaption>在左侧编辑 Markdown，在右侧查看同一页的标题和表格。 <a href="./assets/screenshots/markdown.png">查看原图</a></figcaption>
+                    </figure>
+                </div>
+            </section>
+        </section>
+
+        <section class="features section-space" id="features" aria-labelledby="features-title">
+            <div class="shell">
+                <div class="section-heading"><div><p class="eyebrow">BUILT FOR YOUR DATA</p><h2 id="features-title">文件再复杂，<br>思路依然清晰。</h2></div><p>为研究中那些不太“普通”的文本而准备。<br>大文件、长行与远程数据，各有合适的打开方式。</p></div>
+                <div class="feature-grid">
+                    <article class="feature"><div class="feature-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 4h13l5 5v19H7zM20 4v6h5M11 15h10M11 20h10M11 25h6"/></svg><span>01 / LARGE FILES</span></div><h3>聚焦当前窗口，轻装浏览大文件</h3><p>按需读取正文，结合索引定位。让文本显示围绕当前工作区域展开，减少整份文件常驻内存的负担。</p><div class="window-visual" aria-hidden="true"><span></span><span></span><span class="focused"></span><span></span><span></span><i>当前窗口</i></div></article>
+                    <article class="feature"><div class="feature-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="18" rx="2"/><path d="m8 11 4 4-4 4m8 0h7M12 28h8m-4-5v5"/></svg><span>02 / REMOTE WORKSPACE</span></div><h3>数据在远端，工作区在眼前</h3><p>通过 SSH 连接服务器，在客户端浏览与编辑。搜索、索引等重计算交给远程 Agent，并配合终端和文件传输完成工作。</p><div class="remote-visual" aria-hidden="true"><span>本地编辑器</span><i>← SSH →</i><span>远程 Agent</span></div></article>
+                    <article class="feature"><div class="feature-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 8h22M5 15h22M5 22h13m4-4 5 4-5 4"/></svg><span>03 / LONG LINES</span></div><h3>长序列，也有专属的编辑方式</h3><p>为超长物理行提供独立编辑视图。配合自动换行与行内定位，查看长序列、日志和结构化文本。</p><div class="sequence-visual" aria-hidden="true">ATGC<span>GATC</span>TAAG<span>CTGA</span>CGTA<span>ATGC</span><i>↵</i></div></article>
+                    <article class="feature"><div class="feature-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 5h20v23H6zM13 5v5h5v5h-5v5h5v4"/></svg><span>04 / COMPRESSED FILES</span></div><h3>压缩文件，接入同一套工作流</h3><p>支持 GZIP 与 ZIP 文件的浏览和编辑。具备所需原生库的平台可使用索引随机读取，避免完整解压大型文件。</p><div class="archive-visual" aria-hidden="true"><span>.gz</span><span>.zip</span><i>读取 · 定位 · 编辑</i></div></article>
+                </div>
+                <div class="detail-strip"><span><i>⌘</i> 脚本语法高亮</span><span><i>↶</i> 撤销与重做</span><span><i>◫</i> Markdown 预览</span><span><i>↵</i> 编码与换行保留</span></div>
+            </div>
+        </section>
+
+        <section class="workflow-section section-space" id="workflow" aria-labelledby="workflow-title">
+            <div class="shell workflow-layout">
+                <div class="workflow-intro"><p class="eyebrow">LESS SWITCHING. MORE DOING.</p><h2 id="workflow-title">让研究继续，<br>让工具退后一步。</h2><p>从打开一份结果文件，到修改下一步分析脚本，<br class="desktop-break">把零散的操作，放回连贯的工作流。</p><a href="#guide" class="text-link">从第一份文件开始 <span aria-hidden="true">→</span></a></div>
+                <ol class="workflow-steps"><li><span class="step-index">01</span><div><h3>打开你的工作现场</h3><p>选择本地文件，或连接 SSH 远程工作区。脚本、数据与说明文档，一起就位。</p></div></li><li><span class="step-index">02</span><div><h3>找到真正关心的内容</h3><p>浏览当前窗口，使用查找替换定位文本，切换预览阅读 Markdown 文档。</p></div></li><li><span class="step-index">03</span><div><h3>编辑、保存，继续探索</h3><p>保留编码与换行，支持撤销重做。远程终端让后续命令紧接着你的编辑工作。</p></div></li></ol>
+            </div>
+        </section>
+
+        <section class="guide-section section-space" id="guide" aria-labelledby="guide-title">
+            <div class="shell guide-layout"><div><p class="eyebrow">A GOOD PLACE TO START</p><h2 id="guide-title">开始之前，<br>你可能想知道。</h2></div><div class="faq-list">
+                <details open><summary>如何开始使用？<span aria-hidden="true">+</span></summary><p>下载与你的系统和架构匹配的完整发行包，解压并保留目录结构。Windows 运行 OmniEditor.exe；macOS 与 Linux 使用包内的 run.sh 启动。随后打开一份本地文本，开始编辑。</p></details>
+                <details><summary>需要另外安装 Java 吗？<span aria-hidden="true">+</span></summary><p>完整发行包包含匹配的 Java 运行环境，通常无需另装。请使用包内启动器，并保留随包的运行时、依赖库与配置文件。自行运行应用 JAR 时需要满足 Java 25 的运行要求。</p></details>
+                <details><summary>远程文件如何处理？<span aria-hidden="true">+</span></summary><p>客户端通过 SSH 连接工作区，配合远程 Agent 提供文件编辑、搜索和索引。服务器需要兼容的 Java 25 或更新环境；缺少运行环境时，连接流程会提供相应引导。</p></details>
+                <details><summary>所有平台都支持相同的压缩功能吗？<span aria-hidden="true">+</span></summary><p>压缩随机读取取决于目标平台的原生库。macOS 与 Linux ARM64 的完整原生压缩能力仍需补齐和验证。正式下载页面将标明每个平台已经验证的功能与限制。</p></details>
+            </div></div>
+        </section>
+
+        <section class="download-section" id="download" aria-labelledby="download-title">
+            <div class="shell download-inner"><div class="download-copy"><p class="eyebrow">MAKE ROOM FOR YOUR NEXT DISCOVERY</p><h2 id="download-title">下一次发现，<br>从打开文件开始。</h2><p>选择你的工作平台，让 OmniEditor 加入研究日常。</p></div><div class="download-picker">
+                <label for="platform-select">选择系统与架构</label><div class="select-wrap"><select id="platform-select"><option value="windows-x64">Windows · x64</option><option value="macos-arm64">macOS · Apple Silicon</option><option value="macos-x64">macOS · Intel</option><option value="linux-x64">Linux · x64</option><option value="linux-arm64">Linux · ARM64</option></select><span aria-hidden="true">⌄</span></div>
+                <button class="button button-primary" id="release-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4"/></svg><span id="release-button-label">查看发布状态</span></button>
+                <p id="java-downloads"><a class="text-link" href="./downloads/java/index.html">SSH 服务器 Java 离线包 →</a></p>
+                <p class="release-note" id="release-note">OmniEditor 桌面安装包暂未公开下载。</p>
+            </div></div>
+        </section>
+    </main>
+    <footer><div class="shell footer-top"><a class="brand" href="#" aria-label="返回首页"><img src="./assets/mark.svg" alt="" width="28" height="28"><span>Omni<span class="brand-light">Editor</span><span class="brand-dot">.</span></span></a><span>为文本而生，为探索而用。</span><a href="#main">回到顶部 ↑</a></div><div class="shell footer-bottom"><span>© 2026 OmniEditor</span><span>软件截图使用示例文件</span></div></footer>
+    <dialog id="release-dialog" aria-labelledby="release-dialog-title" aria-describedby="release-dialog-copy"><form method="dialog"><button class="dialog-close" aria-label="关闭发布状态">×</button></form><span class="dialog-icon" aria-hidden="true">↗</span><p class="eyebrow">OmniEditor</p><h2 id="release-dialog-title">发行包准备中</h2><p id="release-dialog-copy">此平台的桌面安装包公开后，会在这里提供下载。SSH 服务器需要 Java 时，可从本页下载离线包。</p><p class="dialog-platform" id="dialog-platform">Windows · x64</p><form method="dialog"><button class="button button-primary">继续浏览</button></form></dialog>
+    <noscript><div class="noscript-note">当前浏览器未启用 JavaScript。你仍可阅读功能介绍和快速开始；软件截图可直接浏览，平台下载选择需要启用 JavaScript。</div></noscript>
+</body>
+</html>
