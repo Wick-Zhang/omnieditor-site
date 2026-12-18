@@ -1,0 +1,2 @@
+*.oe binary
+*.fasta text eol=lf

@@ -1,1 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="9" fill="#e9a35c"/><ellipse cx="17.5" cy="19.5" rx="8" ry="9" fill="none" stroke="#202124" stroke-width="4"/><path d="m29 24-4 6h5l-2 5 7-8h-5l3-3z" fill="#202124"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="2048" viewBox="251.5 101 467 467">
+    <title>OmniEditor</title>
+    <defs>
+        <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="360" y1="156" x2="450" y2="533">
+            <stop stop-color="#102445"/>
+            <stop offset="0.68" stop-color="#112546"/>
+            <stop offset="1" stop-color="#12274c"/>
+        </linearGradient>
+        <linearGradient id="turn" gradientUnits="userSpaceOnUse" x1="512" y1="147" x2="560" y2="281">
+            <stop stop-color="#0e203f"/>
+            <stop offset=".64" stop-color="#0d1f42"/>
+            <stop offset="1" stop-color="#102445"/>
+        </linearGradient>
+        <linearGradient id="page" gradientUnits="userSpaceOnUse" x1="556" y1="323" x2="416" y2="535">
+            <stop stop-color="#182f59"/>
+            <stop offset=".73" stop-color="#193158"/>
+            <stop offset="1" stop-color="#12274c"/>
+        </linearGradient>
+        <path id="letter" fill-rule="evenodd" clip-rule="evenodd" d="M444.5 122.45
+            C511.6 122.45 549.5 174.1 547.7 257.05
+            C621.2 252.2 669.7 278.2 678.45 339.45
+            Q674.6 341.1 671.2 344.2
+            L534.5 480.5 Q532.5 482.35 531.5 485
+            L508.85 538.05 Q507.9 540.65 507.75 543.6
+            C494.3 546.88 480.9 548.45 466.25 548.45
+            C348.35 548.45 252.08 452.6 252.15 334.4
+            C252.08 229.7 328.05 142.4 427.5 123.85
+            Q435.3 122.45 444.5 122.45Z
+            M366.81 334.45 A99.62 99.62 0 1 0 566.05 334.45 A99.62 99.62 0 1 0 366.81 334.45Z"/>
+        <clipPath id="bounds">
+            <use href="#letter"/>
+        </clipPath>
+    </defs>
+    <use href="#letter" fill="url(#ink)"/>
+    <g clip-path="url(#bounds)">
+        <path fill="url(#turn)" d="M450 122 C509 129 531 172 525 256 L549 287 L665 326 L678.5 341 H690 V105 H450Z"/>
+        <path fill="url(#page)" d="M545 283.6 C598 270.7 669.3 280.7 678.7 341.5 L680 555 H419
+            C387 517 370.2 458.1 397.3 402.5 L545 283.6Z"/>
+    </g>
+    <path fill="#183158" d="M497.7 123.85
+        A213 213 0 0 1 676.35 296.55
+        C655.35 261.99 616.91 244.67 569.41 244.39
+        Q559.25 244.55 558.48 234.45
+        C554.68 183.84 535.91 142.20 497.7 123.85Z"/>
+    <g fill="#102446">
+        <path d="M668.45 367.7 L681.55 354.65 Q689.1 348.4 696.7 354.4 L715.0 372.05
+            Q720.9 380.4 714.25 388.15 L701.85 400.75Z"/>
+        <path fill-rule="evenodd" d="M661.15 374.8 L694.55 408.1 L579.45 523.3
+            Q577.9 524.9 575.15 526.05 L549.45 537.85 H675.4
+            A5.2 5.2 0 0 1 675.4 548.25 H528.05
+            C524.15 548.25 521.8 544.65 523.45 540.85 L544.35 492.55 Q545.3 490.55 547.3 488.85Z
+            M551.15 497.05 L540.23 523.1 L547.15 530.05 L572.8 518.5Z"/>
+    </g>
+</svg>
