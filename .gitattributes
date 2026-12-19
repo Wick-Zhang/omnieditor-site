@@ -1,2 +1,3 @@
 *.oe binary
+downloads/updates/objects/* binary
 *.fasta text eol=lf
