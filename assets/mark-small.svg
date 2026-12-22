@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+    <title>OmniEditor</title>
+    <!-- Same small-size silhouette as ApplicationIcons.compactMark(). -->
+    <rect width="32" height="32" rx="7.04" fill="#fff"/>
+    <path transform="translate(2.4 2.4) scale(.85)" fill="#112546" fill-rule="evenodd" d="
+        M13 1.5 C18 1 20 5.5 20 11 C25 10.7 28.5 12.5 29 16.2
+        L19 26.2 17.5 30.3 C8.3 32 0 25 0 16 C0 8.7 5.6 2.5 13 1.5Z
+        M7.8 16 A6.9 7 0 1 0 21.6 16 A6.9 7 0 1 0 7.8 16Z
+        M17 1.6 C23.2 2.6 28.1 7.3 29.1 13.4 C27.7 11.1 25.1 9.8 22 9.8
+        Q21.2 9.8 21.1 9 C20.8 5.6 19.6 2.9 17 1.6Z
+        M20.4 26.7 L28.1 19.1 30.9 21.9 23.6 29.2 29.4 29.2 29.4 30.5 19 30.5Z
+        M21.3 26.7 L23.1 28.5 20.6 29.2Z
+        M29 18.5 L30 17.5 Q30.6 16.9 31.3 17.6 L31.8 18.1 Q32.5 18.9 31.5 21Z"/>
+</svg>
