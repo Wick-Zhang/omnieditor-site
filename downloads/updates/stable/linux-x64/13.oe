@@ -1,0 +1,317 @@
+mgfaGAM6GJRTQRUbSIkpCZGOVgx/l0CoiFFuEm/ayUO0pmmGtAX4Q+OMovy87ZdNfaY//b+oBLjHr4qzEMoKDw==
+OmniEditor/1	stable	linux-x64	13	1.0.4	89808592	383f6319124fb464ce2543dcf0ab34f8a52b150476fcec8fd7c4ff8ee1befe2d
+F	755	14656	9e0e5b6953501bee1d56bb66a1049aa5e310e20af5a4b101ceafb74db1052070	OmniEditor	
+F	644	4669747	5b9449e98eaac7c08ea67e194b1ed7f1159ef17c0236600d7edb90880c223d22	OmniEditor.jar	
+F	644	2400	c02756bcd9fa8191bf0fda4451bc018414dd44ee35bf09922c24377a475e4b5a	jre/NOTICE	
+F	755	16912	2c6758fcd55b51cd3b8012ebe712504f722a8a0bbb6209b0fccff25960cd41e9	jre/bin/java	
+F	755	16976	baa60e2f0f77857b7176ee91dac66a5ea256f77a43a8b9c5afc008399e58d564	jre/bin/jfr	
+F	755	17016	b436bf43f54d94bf5ec24916271fe6e38e44f081b316242bc0c5c63289bddf56	jre/bin/jrunscript	
+F	755	16984	8a9d9ce67b71ee079af3d4fcb0bb792b5043c75d100ff503db6dd09cc8e55534	jre/bin/jwebserver	
+F	755	16984	62a2b0c312c77e7b4931ec5b2360b83244598514807253cae40e94f34711b438	jre/bin/keytool	
+F	755	16984	0e8aac223d1d59a3d05c48646355c13649f7a9981c88b4eaf2a513c7e7ae1892	jre/bin/rmiregistry	
+F	644	4937	3cc9b87633769414b22c24c97ecded8a15df630fe5ab12abca2398d88e31b32b	jre/conf/jaxp-strict.properties.template	
+F	644	8222	d4f45052a100e5aef02b6638a3b9c69b2bdd46155ceb58a52671e5d594c30100	jre/conf/jaxp.properties	
+F	644	2740	8590633e1e8a7d88ffe74cc04189c5c61b1ed4703180cbc851dcd5575efcce74	jre/conf/logging.properties	
+F	644	3997	0c25d26ee212ca1e8c33f67c3c460d43fe849c3a1d23dbe341148517602b280c	jre/conf/management/jmxremote.access	
+F	644	5690	0273b6a6b9e20e6ce54c5aee70164028e0395063b2b7d39060a40b6495543dbf	jre/conf/management/jmxremote.password.template	
+F	644	15015	75e60327531d34d1ce5eb507db52711a1d926b9c77d14d6b3a392d747105488d	jre/conf/management/management.properties	
+F	644	7341	f0093906820c30e079cbf79bd744d761aaf32ae917598c7ce71fac7eae16f86d	jre/conf/net.properties	
+F	644	1455	e9441e51f0d29e25313d33a9005640f11ad93c27f01bc46a34bf02f2a98ffd6b	jre/conf/sdp/sdp.conf.template	
+F	644	73793	d8583f3389218221f85f4ef2fd440ccb17aa44f0b3f189d08bbba8bf31983cfd	jre/conf/security/java.security	
+F	644	2390	6da0747334b0fea7592fd92614b2bbc8b126535e129b1fee483774d914e98eb5	jre/conf/security/policy/README.txt	
+F	644	146	758b930a526fc670ab7537f8c26321527050a31f5f42149a2dda623c56a0a1a9	jre/conf/security/policy/limited/default_US_export.policy	
+F	644	647	2b2627548e61316150d47ffc3e6cad465ca05b3cccd4785eb7d21aa7baa0f441	jre/conf/security/policy/limited/default_local.policy	
+F	644	566	8c3d7648abcd95a272ce12db870082937f4d7f6878d730d83cb7fbb31eb8b2c9	jre/conf/security/policy/limited/exempt_local.policy	
+F	644	146	758b930a526fc670ab7537f8c26321527050a31f5f42149a2dda623c56a0a1a9	jre/conf/security/policy/unlimited/default_US_export.policy	
+F	644	193	8d8a318e6d90dfd7e26612d2b6385aa704f686ca6134c551f8928418d92b851a	jre/conf/security/policy/unlimited/default_local.policy	
+F	644	1210	299c2360b6155eb28990ec49cd21753f97e43442fe8fab03e04f3e213df43a66	jre/conf/sound.properties	
+F	444	2114	a69bce275ba7a3570af6579cb0f55682cd75fedfcd49e0e8e9022270c447c916	jre/legal/java.base/ADDITIONAL_LICENSE_INFO	
+F	444	1514	75292f03bf23d3db7c985aecc191029b93883200721ed23ed34a2e601463df33	jre/legal/java.base/ASSEMBLY_EXCEPTION	
+F	444	19274	4b9abebc4338048a7c2dc184e9f800deb349366bdf28eb23c2677a77b4c87726	jre/legal/java.base/LICENSE	
+F	444	1444	45c6d4da48325edfbff3dcf71c704e504c057904435ed23c6d57046d551eb69d	jre/legal/java.base/aes.md	
+F	444	1556	bef40679922d6fdfb7e4ddb223ad6722300f6054ba737bbf6188d60fcec517f9	jre/legal/java.base/c-libutl.md	
+F	444	8790	472e341c36efc1136860ed7a6461a2af4a53ae95d55d1126726340f5ba62b06a	jre/legal/java.base/cldr.md	
+F	444	128099	589e34f142cdf7d1430daa573e61c2e3dd0330c9eb5a2c00d4a98b3a4450810b	jre/legal/java.base/gcc.md	
+F	444	4147	be23ad20a8231d2241b37fcf401548febd8597de8373f89268882020cb7c8818	jre/legal/java.base/icu.md	
+F	444	17783	861de1e4992a7d28f1de25c73cd50d26a94779ebd749c0643fecfa56442c3429	jre/legal/java.base/public_suffix.md	
+F	444	8256	5a792b5a74ad2a5f3d6a7ad8b7a841116e58a772c18bc6e392320a365b222c76	jre/legal/java.base/siphash.md	
+F	444	15098	5194d6760f2e7eccc07804196cc619f84e730fa9d10c0529b71416186f4d12dc	jre/legal/java.base/unicode.md	
+F	444	1010	c9c70c36a1f0325e8788771906202d42ba6ab4205caca44ec0f665707e83226b	jre/legal/java.base/zlib.md	
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.compiler/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.compiler/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.compiler/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.datatransfer/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.datatransfer/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.datatransfer/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.desktop/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.desktop/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.desktop/LICENSE	../java.base/LICENSE
+F	444	167	04d61e3e8e71dd452ebe52008af5378d9f6640d14578aeb515dc5375973b0189	jre/legal/java.desktop/colorimaging.md	
+F	444	30570	e1f43089a3d7f846ac72709ba3f5e3dfe4a07955cbb1f5b580c3c41cf93792dd	jre/legal/java.desktop/freetype.md	
+F	444	1689	206aab89ec75968e48a6a1ed6df7d8b9bfb7aea12cbe4c9345d93e5d97460a25	jre/legal/java.desktop/giflib.md	
+F	444	3629	5ec7cba7f8e7fc3a089213140aab6fa1b3bd5bf8a91bf8bddb3b8d315fc5f7d0	jre/legal/java.desktop/harfbuzz.md	
+F	444	3474	c1dfb9719a71ad9f861f8728550542d681e25c8ef40e6393606e6e2a0c1d653a	jre/legal/java.desktop/jpeg.md	
+F	444	2655	6d409e73a4ce3c25479b4fb01d05fe79c0458bcd1dccc07f72d3e211d64ac8ce	jre/legal/java.desktop/lcms.md	
+F	444	7519	f73afb394792f3aeecd959e89487603677a430e56b44eba596d8b572accfd540	jre/legal/java.desktop/libpng.md	
+F	444	5732	63f4e6f75caebbccb95d903fb43e46ac7111b3624d0a34f146b276d7d9e7b152	jre/legal/java.desktop/mesa3d.md	
+F	444	1479	56a8fb1652c70ac204d13bb52ca4d678162e7d21a97d10209c2a633de8082de0	jre/legal/java.desktop/pipewire.md	
+F	444	1348	1d4ffa93c87f35084b02a7aa90a21084b4019db4fe1003c2e5ce775b4a384f59	jre/legal/java.desktop/xwd.md	
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.instrument/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.instrument/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.instrument/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.logging/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.logging/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.logging/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.management.rmi/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.management.rmi/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.management.rmi/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.management/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.management/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.management/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.naming/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.naming/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.naming/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.net.http/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.net.http/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.net.http/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.prefs/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.prefs/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.prefs/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.rmi/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.rmi/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.rmi/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.scripting/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.scripting/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.scripting/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.se/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.se/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.se/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.security.jgss/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.security.jgss/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.security.jgss/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.security.sasl/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.security.sasl/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.security.sasl/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.smartcardio/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.smartcardio/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.smartcardio/LICENSE	../java.base/LICENSE
+F	444	2155	3ad4c89f51e0c79170a6e5eaaae1429db25745dbe5a84fc61804caeec2fec54f	jre/legal/java.smartcardio/pcsclite.md	
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.sql.rowset/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.sql.rowset/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.sql.rowset/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.sql/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.sql/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.sql/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.transaction.xa/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.transaction.xa/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.transaction.xa/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.xml.crypto/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.xml.crypto/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.xml.crypto/LICENSE	../java.base/LICENSE
+F	444	11505	d08690d25f660f145c73365d260ed522cd0aace8a0e1396706551b7a1ae8c9a3	jre/legal/java.xml.crypto/santuario.md	
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/java.xml/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/java.xml/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/java.xml/LICENSE	../java.base/LICENSE
+F	444	11196	cd578186ad93de46cca29ec8ace2b11f9da751987f3f140e6095c528596cc8c1	jre/legal/java.xml/bcel.md	
+F	444	3761	6686e8877667584a3a7c07344baadca1a03e29f677162d87c3c0811e990d1148	jre/legal/java.xml/dom.md	
+F	444	1448	8d5dcfdf50455a3c34c753a98f21e953248af200415a9084e3f102cb6c43b8bf	jre/legal/java.xml/jcup.md	
+F	444	2138	b220f891e5bfa3aa4b2a4b34dfab53a291553c2ae0fd0b15a4cb1116d4e97770	jre/legal/java.xml/schema10part1.md	
+F	444	2136	2350e35e91866d5ee5bd7ee7c303b3e424bbca335d36c71452588aac494eaa3e	jre/legal/java.xml/schema10part2.md	
+F	444	13477	02bd013fc3f438dbb8fa41fa57888177e015efa6431d37fce6e794c6f353a6a1	jre/legal/java.xml/xalan.md	
+F	444	11848	4a6bf6b367193ee68681cb2d9fed30ffc5d62dd2d477bd62e0271707d71b3244	jre/legal/java.xml/xerces.md	
+F	444	2634	9a5cde47073ca80cf59127891420f4aed603eb65070738ad027bb19e76fb9319	jre/legal/java.xml/xhtml10.md	
+F	444	7521	7bc51d884aaae6ef27551ee78d404ba3116356790da3d06b665679eb2e1cc002	jre/legal/java.xml/xhtml10schema.md	
+F	444	3258	4f99a390896f0f55a0b78376de89bfd2ac845713de85e67e37f884b77e0c3122	jre/legal/java.xml/xhtml11.md	
+F	444	3224	8cd69b1392e286538008f4cb003f85caea3a375c619e697813d820b69857cf74	jre/legal/java.xml/xhtml11schema.md	
+F	444	2719	afec263bf5dc67697ee33734ee243f86a878161335ef6298273e4041673b0544	jre/legal/java.xml/xmlspec.md	
+F	444	1951	498a5fec63509a8f3949983bb6878ac5c95aaf1d5e3679272d93314371aa0211	jre/legal/java.xml/xmlxsd.md	
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.accessibility/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.accessibility/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.accessibility/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.charsets/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.charsets/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.charsets/LICENSE	../java.base/LICENSE
+F	644	2114	a69bce275ba7a3570af6579cb0f55682cd75fedfcd49e0e8e9022270c447c916	jre/legal/jdk.compiler/ADDITIONAL_LICENSE_INFO	
+F	644	1514	75292f03bf23d3db7c985aecc191029b93883200721ed23ed34a2e601463df33	jre/legal/jdk.compiler/ASSEMBLY_EXCEPTION	
+F	644	19274	4b9abebc4338048a7c2dc184e9f800deb349366bdf28eb23c2677a77b4c87726	jre/legal/jdk.compiler/LICENSE	
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.crypto.cryptoki/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.crypto.cryptoki/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.crypto.cryptoki/LICENSE	../java.base/LICENSE
+F	444	4095	1f36ff1342a581142c858f90064e20633d43529ac82adb85345bd902a14e18b2	jre/legal/jdk.crypto.cryptoki/pkcs11cryptotoken.md	
+F	444	2131	371974b1fca3744a3892c7ee1fcc593b8b4281fc218f4cafd2f709e9df5fd81d	jre/legal/jdk.crypto.cryptoki/pkcs11wrapper.md	
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.dynalink/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.dynalink/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.dynalink/LICENSE	../java.base/LICENSE
+F	444	1502	17312591cabee3ef6c34ed8897d92e4e361ba9cea41ec00dcd61a322a8fc2cdb	jre/legal/jdk.dynalink/dynalink.md	
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.graal.compiler.management/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.graal.compiler.management/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.graal.compiler.management/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.graal.compiler/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.graal.compiler/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.graal.compiler/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.httpserver/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.httpserver/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.httpserver/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.incubator.vector/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.incubator.vector/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.incubator.vector/LICENSE	../java.base/LICENSE
+F	444	20491	ee27da65f6a1025fe5a4dc190c3ec3301876e4c0b4b37a7dcf0d104091d83191	jre/legal/jdk.incubator.vector/sleef.md	
+F	644	2114	a69bce275ba7a3570af6579cb0f55682cd75fedfcd49e0e8e9022270c447c916	jre/legal/jdk.internal.opt/ADDITIONAL_LICENSE_INFO	
+F	644	1514	75292f03bf23d3db7c985aecc191029b93883200721ed23ed34a2e601463df33	jre/legal/jdk.internal.opt/ASSEMBLY_EXCEPTION	
+F	644	19274	4b9abebc4338048a7c2dc184e9f800deb349366bdf28eb23c2677a77b4c87726	jre/legal/jdk.internal.opt/LICENSE	
+F	644	1122	99bc67f93cf57d6d20e6047731c93fbb267d70fbdd4115d119e0f85c6efe5c05	jre/legal/jdk.internal.opt/jopt-simple.md	
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.internal.vm.ci/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.internal.vm.ci/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.internal.vm.ci/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.jdwp.agent/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.jdwp.agent/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.jdwp.agent/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.jfr/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.jfr/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.jfr/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.jsobject/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.jsobject/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.jsobject/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.localedata/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.localedata/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.localedata/LICENSE	../java.base/LICENSE
+L	777	20	4ff178b7bddcd334df62cf8f958ef7edffcf086326fbb99a9cf3935d7502a765	jre/legal/jdk.localedata/cldr.md	../java.base/cldr.md
+F	444	1346	c326144a2351c9608fa708b5d7d3c5a3da03e82b66479b128e9db4969539824a	jre/legal/jdk.localedata/thaidict.md	
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.management.agent/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.management.agent/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.management.agent/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.management.jfr/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.management.jfr/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.management.jfr/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.management/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.management/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.management/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.naming.dns/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.naming.dns/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.naming.dns/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.naming.rmi/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.naming.rmi/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.naming.rmi/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.net/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.net/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.net/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.nio.mapmode/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.nio.mapmode/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.nio.mapmode/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.sctp/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.sctp/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.sctp/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.security.auth/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.security.auth/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.security.auth/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.security.jgss/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.security.jgss/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.security.jgss/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.unsupported/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.unsupported/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.unsupported/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.xml.dom/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.xml.dom/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.xml.dom/LICENSE	../java.base/LICENSE
+L	777	36	e0fa2589f69ee66ddb1e70ab1a6d4601c0fde4541d3f280204d90fae5054d12c	jre/legal/jdk.zipfs/ADDITIONAL_LICENSE_INFO	../java.base/ADDITIONAL_LICENSE_INFO
+L	777	31	e1b8eaabb07a9f1632120e14d00f070f72892557f7da967361988e076880d320	jre/legal/jdk.zipfs/ASSEMBLY_EXCEPTION	../java.base/ASSEMBLY_EXCEPTION
+L	777	20	834f0efca8ef1e850ea0f48db58ac58b9f9344d7287e5e4c5a376b4532012eab	jre/legal/jdk.zipfs/LICENSE	../java.base/LICENSE
+F	644	84836	f540219da3c3c4dda16475d73af0a886872817e21fad447f514595fbedb0aa7a	jre/lib/classlist	
+F	644	3126852	a36355459d4f472583697f2bf0fe3fb745e8c2cfd08dace4b3f906186eecd1bf	jre/lib/ct.sym	
+F	755	16576	2d23851d35c953340bf58c0e641f4fd0c8ca6847d30d038b3faea91a6f3bb7e7	jre/lib/jexec	
+F	644	40505	26f2d7bf2f8473b3849f9480629eee695edf59fd667da838890a22919237718a	jre/lib/jfr/default.jfc	
+F	644	40387	3e2c847608b1e7d182337f56bbf75b6a026ba4e9634b398bd92aec865e9ea8a7	jre/lib/jfr/profile.jfc	
+F	644	109853	9db95684ba3dcd3ef5409df32a3f32388b0f59f502a437591f3cf5a7ba0fcf58	jre/lib/jrt-fs.jar	
+F	755	21896	00933bdd3dd07e632a994b505cc91aee0ef0dfbc02e2e6a012a6ddce71bc4ce7	jre/lib/jspawnhelper	
+F	644	29	aa9efb969444c1484e29adecab55a122458090616e766b2f1230ef05bc3867e0	jre/lib/jvm.cfg	
+F	644	928936	24543cd49e2de4dc52b18b0efdb6120198d885083792cb20dd881a0dfd79da46	jre/lib/libawt.so	
+F	644	40480	9e2d0077ac6de263a5d1857fede6d55643aaec611aff6b1599886fa8149e3464	jre/lib/libawt_headless.so	
+F	644	525656	3fd04e2653258154cecc7b8be3f3aa359106b3f82c66fd2c46ff7244da087c79	jre/lib/libawt_xawt.so	
+F	644	36616	2f7357a6520af90c8d869e1fa447e335b788d77eb8c4f0b644136043df075459	jre/lib/libdt_socket.so	
+F	644	17376	0ea6dd6ba858cf1701ecf3a1dbd12d6574c0f90649b3e480534530f2f81d604b	jre/lib/libextnet.so	
+F	644	1842480	ff8b9a4b355cb62c4889b6237ba7a1db5e27aaf0e6226cac47890087e72a3818	jre/lib/libfontmanager.so	
+F	644	780304	169f4e7e4e811549c263818dfe90af822bfe168932287f3c448e46268ab6d0e5	jre/lib/libfreetype.so	
+F	644	55128	29ada391777c295f03f893fe1a3b846b85fa9b198aa9ebd5aa9b95913f4c9296	jre/lib/libinstrument.so	
+F	644	55664	bd152ec46e0ed8995e52d5262a6102cc5fd73bbc957586ddfeca4f589eaed635	jre/lib/libj2gss.so	
+F	644	21936	edbc0168eb3d2387adf7356a2409ae6ddf9a5a36c0fc04719bcc1eec3a162119	jre/lib/libj2pcsc.so	
+F	644	101296	beb24c0998b44bf502d846f90054051bdc66d2320cec02f075469754c2235f6b	jre/lib/libj2pkcs11.so	
+F	644	16264	d09eb4a73d12663ea469ab837e4d9d722de51bcf239c401b281e7ebad0fb9791	jre/lib/libjaas.so	
+F	644	180776	55a5f14cc3d85ba84de3cca3b3eba732fc8229c23d5cfcbe391361282da41119	jre/lib/libjava.so	
+F	644	244424	b78757a2a099f1c525c76be6c154c14ec2798254bdb83b40d53ca4b17dc68cdf	jre/lib/libjavajpeg.so	
+F	644	16152	3ab1a65fae5838a28c82a8747e91d75666c6936f0770983684bf5a321c16d60c	jre/lib/libjawt.so	
+F	644	307464	e636d5f57a403c5ff2c9a7e1c0ee1d404bd4670d4474e2822106714120296b28	jre/lib/libjdwp.so	
+F	644	172424	0a12af77b5ae78bdf44a55add821c26004611579a25a6eaeac703dfedcffae97	jre/lib/libjimage.so	
+F	644	125360	cb175105fb31ca6f9a5e5f338ca297d36b63fd2982e504d67596f0156d877dca	jre/lib/libjli.so	
+F	644	17328	07114e5e0f46abb606d56a8a84a1dbd35270f21fd4e5a056b88a5c77223f47df	jre/lib/libjsig.so	
+F	644	85952	e317cfd6589a269b494ee1964cd4a3a94a360bd16f38c777647e402a5ed7b069	jre/lib/libjsound.so	
+F	644	871616	611370ac8939ee4e10d349233c245d9879dfc80a26580bfbd83a29892476e262	jre/lib/libjsvml.so	
+F	644	537936	f9b4d8b3273befef7e5caf31f2d00392bb974d5648c23af4e0c4e3c4bb43339d	jre/lib/liblcms.so	
+F	644	29944	44d03d9cc4dd81595da24c0aad88eb60811fb10d0590ed9133d10818bc83e000	jre/lib/libmanagement.so	
+F	644	16200	e73c1fb818ec99ef0f6935996a405ae61b3dc9cbaac5e7eae670959b92803616	jre/lib/libmanagement_agent.so	
+F	644	37632	9ec615495f389d3c19b53096352cbc62cbd80cb2c2af0c6515e1dcb041ac421e	jre/lib/libmanagement_ext.so	
+F	644	607464	10b3631a776f65b0ddcbdb17a7b8a18f30d3f8fac83ad6144e2290df1f76522f	jre/lib/libmlib_image.so	
+F	644	66280	967299c57a0d59722554fe47b9daaddc1ea2daf29cc35454a75116871df38311	jre/lib/libnet.so	
+F	644	114744	21ffd66eced1627fb2089074788dd3908c00a56e6fd4c323f9c98e3669954fed	jre/lib/libnio.so	
+F	644	16352	1f624ffbadb0ff1ef22772f46f2d3d0cd3f394b246e29291984edf11508f1471	jre/lib/libprefs.so	
+F	644	15912	783a862d4ce4b99fa4deada079300d400aa5841fc886424438fac2ac53412b4c	jre/lib/librmi.so	
+F	644	36648	92eaffc69bc41ce3950bf18ca77872b98a8863011269b0f7261e3ae91fc6d7c6	jre/lib/libsctp.so	
+F	644	270968	4ddf36f97a58f5971bedb770ecf7d2aa43fc228fedee8de7fa19c5a9eb8442b2	jre/lib/libsimdsort.so	
+F	644	367320	55f678a0a7be3fd556cb1fe8cf885b06ac9df06034a62bcff1b64b393da19a1a	jre/lib/libsplashscreen.so	
+F	644	15808	64d919358f57370aeb692fc5629c85ab38b20bf44bc2009fab9c6041c3c4d86c	jre/lib/libsyslookup.so	
+F	644	72856	e20f16d5142e3b474a27a5dbbe863d37bfa820e2eee9d86ed06d9f2c09ba2c43	jre/lib/libverify.so	
+F	644	133336	1b12c54722b7336209b19afdd8d0c839afefacad7c736d3d23afc411c5fce13a	jre/lib/libzip.so	
+F	644	46376869	7b89720532ab0a13f2467c9d9eb8f49adb9d1806383caf20283c5835672db307	jre/lib/modules	
+F	644	3793	5a4bd51b969bf187ff86d94f4a71fdfbfa602762975fa3c73d264b4575f7c78f	jre/lib/psfont.properties.ja	
+F	644	11402	cfb2f55fc4a22368567273c38f1afe3fc627ad56710a1d922ada68015710e53f	jre/lib/psfontj2d.properties	
+F	644	2488	96572f243f31c2ef81a6e627542e596f6a9295cff3c7ae095c1b595cb1457ded	jre/lib/security/blocked.certs	
+F	644	154503	628b436e6698c364c5498a32c5bff91806bea7a9b501f75e2289ddc60b4ca7ef	jre/lib/security/cacerts	
+F	644	227396	16b42002aa6f83a7763c4cdbd399ecf738460377d447e362884495545afd60a3	jre/lib/security/public_suffix_list.dat	
+F	644	17328	07114e5e0f46abb606d56a8a84a1dbd35270f21fd4e5a056b88a5c77223f47df	jre/lib/server/libjsig.so	
+F	644	29934696	24946c6c30cc5490c441f9a78e0222925de297b50cba306607f1a6bead24fcb3	jre/lib/server/libjvm.so	
+F	644	103876	a02e3a23d67255782b11ab81070902235ab564080f0f65ffe2a989cdaa86fe89	jre/lib/tzdb.dat	
+F	644	1347	67dbca447c407586b7064b3194da2709c59f398bb810773fd17d70cbe61f2948	jre/release	
+F	644	30651	61666dbce7e42e6c85b43c04fcfb8293a21dcb55b3c80e869270ce42c01a6b35	lib/annotations-24.0.1.jar	
+F	644	1165716	c87f16ed9e5ec61bc94151e9f3646ac44e50cd448121ce84367fa4b7ec7ec1bb	lib/bcpkix-jdk18on-1.84.jar	
+F	644	8919063	64d6c5a6121fcd927152dd182cbed39afe0fda641a970d9bcc0c9cb1858b2731	lib/bcprov-jdk18on-1.84.jar	
+F	644	707499	b374e16963421fb9cfb01cc20d7ad8fd2f8b8188e3eef0ec0a8965e245f7619a	lib/bcutil-jdk18on-1.84.jar	
+F	644	170750	81084a7035046fe306f0dbf16ef57a68d08ee5c97004ea867e62b5db46e98afb	lib/commonmark-0.21.0.jar	
+F	644	19604	fc05fe991f2254ab0c8f6ccb9f0b6ec1c2b6df350389ed3e411ac6f52e7a75e5	lib/commonmark-ext-gfm-tables-0.21.0.jar	
+F	644	374716	5c3881e4f556855e9c532927ee0c9dfde94cc66760d5805c031a59887070af5f	lib/commons-codec-1.19.0.jar	
+F	644	1117221	e1522945218456f3649a39bc4afd70ce4bd466221519dba7d378f2141a4642ca	lib/commons-compress-1.28.0.jar	
+F	644	563971	df90bba0fe3cb586b7f164e78fe8f8f4da3f2dd5c27fa645f888100ccc25dd72	lib/commons-io-2.20.0.jar	
+F	644	702952	4eeeae8d20c078abb64b015ec158add383ac581571cddc45c68f0c9ae0230720	lib/commons-lang3-3.18.0.jar	
+F	644	29664	e1ec96c7f00c764206e5f55046de017ed28a2669afe4b469f883ea690fd1659a	lib/flatlaf-3.7.1-linux-x86_64.so	
+F	644	1010321	11f498f3c89596a782fceaa727c853a665067aeabc09bd682dc53b3ef237d0c7	lib/flatlaf-3.7.1.jar	
+F	644	286972	94855942d4992f112946d3de1c334e709237b8126d8130bf07807c018a4a2120	lib/gson-2.13.1.jar	
+F	644	1760082	ef11e1741a65160c5619cd2c3c79c40ee0affda847062f012616034b9d10e719	lib/jcodings-1.0.63.jar	
+F	644	282691	3808fff4fcaf53cb57c411726f52605ef8e3fcf26b40b2902752a722ee178a0b	lib/jediterm-core-3.76.jar	
+F	644	116196	c0ff581b985a431f0f66bbaa34cbeee89084b5533e4fdd3d3615a3b390b3c52f	lib/jediterm-ui-3.76.jar	
+F	644	232385	fb33f60ab43e38653317bbf41a1fec89cbee270c48e53b0b56d1165c00de0e07	lib/joni-2.2.6.jar	
+F	644	1841929	ccb14ff83fabcb11458b798dbc9824748ccdffeec79c9aba789e6ed1cda86b1c	lib/kotlin-stdlib-2.4.0.jar	
+F	644	718995	db51dd8fedb86c0c3f181de036fe8ff876b3b6c98a30d169af7ee612b86fbf67	lib/mina-core-2.2.10.jar	
+F	644	63160	c22949a1346370cfd85dfe47d807d9df133622dea82afce585e7e8fb3a754757	lib/native/linux-aarch64/libomnieditor_deflate_v1.so	
+F	644	94	18d72643c0f6add08abe221684ea4f94c560e307b1a1db1bd2db227c53cdc7e3	lib/native/linux-aarch64/libomnieditor_deflate_v1.so.sha256	
+F	644	64864	71aaa9c393f97305e6ac346c7351e11fcb5de12f4fe6bfd8cabf66d285074014	lib/native/linux-x86_64/libomnieditor_deflate_v1.so	
+F	644	94	a1861c2dc3bf573a5d8ddbc931241a32656345f2f2451b745f2fd3247501e730	lib/native/linux-x86_64/libomnieditor_deflate_v1.so.sha256	
+F	644	4419049	30dd7af97893a94fd32d69bb9d39081f2d2685c2dbc3c406d1a58013b8c2b862	lib/remote-file-agent.jar	
+F	644	64579	0818930dc8d7debb403204611691da58e49d42c50b6ffcfdce02dadb7c3c2b6c	lib/slf4j-api-2.0.9.jar	
+F	644	4932	5612367b12bac3eacf4e6ff4e06ce5ba1c83c4d8d6d5e2ea5f924635717a6d83	lib/slf4j-nop-2.0.9.jar	
+F	644	300020	c99d9fd66c7c251d881a9cd95089b7c8044c29a1b02983d7036981bd4354ec37	lib/snakeyaml-engine-2.10.jar	
+F	644	966617	41cef234f894e435ae2141e24baa25baf238a273cd28c6bbadcf830b1b2d68cb	lib/sshd-common-2.19.0.jar	
+F	644	964323	7215350bf71d95a34494f823a7451f966a2995b59e99fdf8ee9cbd63ef78cdb3	lib/sshd-core-2.19.0.jar	
+F	644	31864	da1088d16ba7953444b7d9aefcfc60c9b5e000bf26542d4c3ed0573f692bf14a	lib/sshd-mina-2.19.0.jar	
+F	644	393011	a3ad30d2feba9fad589c7ad9117fcd9d332823697d59eb424fe2902f4d805575	lib/sshd-sftp-2.19.0.jar	
+F	644	315195	8ed77bdc34494e18c7a998c4bfa89807c3b73455285bceb563971f828bd777ff	lib/tm4e-core-0.18.0.jar	
+F	644	1120	89e61e44dcdd5bf128446fcdb8b2adf41d597d5c5a3de25e91c0b682af710ed8	licenses/BOUNCYCASTLE-LICENSE.txt	
+F	644	1300	11cfcf6da0142fb1971c1f40f5924ddded14454e2793d7f1dd87c9f4abe42dfd	licenses/COMMONMARK-LICENSE.txt	
+F	644	1596	d89bb3922417fd3027255ae3501a3900ff38f227499d463e5ba719f8ce38ab5b	licenses/THIRD-PARTY-NOTICES.txt	
+F	644	1002	e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2	licenses/ZLIB-LICENSE.txt	
+F	644	11352	8c1e966c7855fb54027bcaf6ebe7a43abe4785791e8cf9148c363761d493d097	licenses/terminal/ANNOTATIONS-LICENSE.txt	
+F	644	11750	2245a990b635558be210fb3eb4f8a6f7a49aebc0fefbf5859146a65ddc7ddcf3	licenses/terminal/JEDITERM-APACHE-2.0.txt	
+F	644	7651	da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768	licenses/terminal/JEDITERM-LGPLv3.txt	
+F	644	3627	0a314ac703b5674367370c3c4797eee2e0ebfe43de0f3d28a9f99c7ac0138010	licenses/terminal/JEDITERM-README.md	
+F	644	11358	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	licenses/terminal/KOTLIN-LICENSE.txt	
+F	644	1154	6fbe2eaf44b193b8a40eed9208f52848572224ad8d7672dd09418aa174847e73	licenses/terminal/SLF4J-LICENSE.txt	
+F	644	3	1a252402972f6057fa53cc172b52b9ffca698e18311facd0f3b06ecaaef79e17	release.id	
+F	644	4356	f77e0f9b5df00f16bbfac10f6ad78777c47f7c60d93f49929ed38de51d9b206c	runtimes/manifest.json	
+F	644	131	26df93e41cf5e95219a67402c98afe481076c72aadd15b81bef1c70e67f9a237	update.properties	
