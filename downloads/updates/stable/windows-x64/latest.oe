@@ -1,7 +1,7 @@
-4liyBKVxhPM0257qoiOsJDW2y1pVCcogCOLvlo+D17uBDl5BCo6vTMPhoIKeSCjGM4xEbpa4/nO6OvfZZqlWBQ==
-OmniEditor/1	stable	windows-x64	14	1.0.0	91922585	341b35d661bee4d27a3fd5214a6c04e9c9b6a23b3b1675d3ef1fabc0f6864589
-F	644	50176	6aa69cb7b0b3828ab192ae8221053502ea581f6a17637298381b1389e14e705c	OmniEditor.exe	
-F	644	4670871	d9483ad11b0f6817931dabe2e3547dddc4a072087ee8e13be97c3cc96660bdbf	app/OmniEditor.jar	
+901Z24lExdoNBut77Fgp/3MQPAEnDqw5rLXsmW/YWQC+PdgDAmJIsnG5INQAU+dGUzfL4ds4pL/pnq/556ZADQ==
+OmniEditor/1	stable	windows-x64	15	1.0.1	91951568	92fe5d80fef0ba2e724ccc5e9852717bd6dbd9a92343f7ee440acb24abef813e
+F	644	50176	fefb5a34f42249e6f6ae42104da6dd2c162c5d3a0f1e664d9466361f16380c16	OmniEditor.exe	
+F	644	4687055	3aa3a40c6fe87aaf98a95d9114b27aeabb6e96d84e5e1119335e160b1f465210	app/OmniEditor.jar	
 F	644	241	4ded1a215bf0c2047a57c42a803694819c6055812481cdb091d3c5a542d82807	app/desktop-runtime.properties	
 F	644	64	a509072c4be31a984abadd44fe742d0e384c45fdfc00c879b00cc87114f1c753	app/jre/windows-x86_64-jlink-8f650adab6d86e931afd/.complete	
 F	644	32317	8f650adab6d86e931afd126b81fd9c7f2caf49183c7728087be31f9b2a5257e9	app/jre/windows-x86_64-jlink-8f650adab6d86e931afd/files.sha256	
@@ -355,7 +355,7 @@ F	644	64864	71aaa9c393f97305e6ac346c7351e11fcb5de12f4fe6bfd8cabf66d285074014	app
 F	644	94	a1861c2dc3bf573a5d8ddbc931241a32656345f2f2451b745f2fd3247501e730	app/lib/native/linux-x86_64/libomnieditor_deflate_v1.so.sha256	
 F	644	223232	2bf4d5de12146ab1477a5a65e965819ef00e53834ab12ae536c2be685e59d62a	app/lib/native/windows-x86_64/omnieditor_deflate_v1.dll	
 F	644	92	43c24678221fb4c3494cc4c70f9a7cb8ac654faf3926142b5c41c34e7cd0cd9d	app/lib/native/windows-x86_64/omnieditor_deflate_v1.dll.sha256	
-F	644	4419320	ba73f916aa3df426785202645a8b532eec04a4990e4f2262d27eed54dbd7f37d	app/lib/remote-file-agent.jar	
+F	644	4433935	6023186b8e6898d9a55c2ee521f3eadff6ae323b08406c7702cc1651325f91ee	app/lib/remote-file-agent.jar	
 F	644	64579	0818930dc8d7debb403204611691da58e49d42c50b6ffcfdce02dadb7c3c2b6c	app/lib/slf4j-api-2.0.9.jar	
 F	644	4932	5612367b12bac3eacf4e6ff4e06ce5ba1c83c4d8d6d5e2ea5f924635717a6d83	app/lib/slf4j-nop-2.0.9.jar	
 F	644	300020	c99d9fd66c7c251d881a9cd95089b7c8044c29a1b02983d7036981bd4354ec37	app/lib/snakeyaml-engine-2.10.jar	
@@ -374,6 +374,6 @@ F	644	7651	da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768	app/
 F	644	3627	0a314ac703b5674367370c3c4797eee2e0ebfe43de0f3d28a9f99c7ac0138010	app/licenses/terminal/JEDITERM-README.md	
 F	644	11358	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	app/licenses/terminal/KOTLIN-LICENSE.txt	
 F	644	1154	6fbe2eaf44b193b8a40eed9208f52848572224ad8d7672dd09418aa174847e73	app/licenses/terminal/SLF4J-LICENSE.txt	
-F	644	3	9a92adbc0cee38ef658c71ce1b1bf8c65668f166bfb213644c895ccb1ad07a25	app/release.id	
+F	644	3	238903180cc104ec2c5d8b3f20c5bc61b389ec0a967df8cc208cdc7cd454174f	app/release.id	
 F	644	4356	f77e0f9b5df00f16bbfac10f6ad78777c47f7c60d93f49929ed38de51d9b206c	app/runtimes/manifest.json	
 F	644	131	26df93e41cf5e95219a67402c98afe481076c72aadd15b81bef1c70e67f9a237	app/update.properties	

@@ -1,7 +1,7 @@
-ikMPrfzATpxvm/XWn2blaz7mQ3qNxsHElyewbbQy2Yf1NG1oDBf7CxsD0D02DlR95SReTn/zYXgvsDoGIHzeBQ==
-OmniEditor/1	stable	linux-arm64	14	1.0.0	88551385	5d42630a1f948c4801399618dfec08f022d97dab987b99b90035aefa0e555bfa
+bKHQUnikuL6t6xh3UU9CRR3qD+iajy4xR3Hfi5VBvm4vBsIxEKKAEL6rj0QWB0h98vIwHmysoneG5gdyAS7pDw==
+OmniEditor/1	stable	linux-arm64	15	1.0.1	88580131	fd9f16d7bd7b47ff218d144a0af80f9ba573d43479fa66f4f80cd7cb0548a973
 F	755	7552	a51b9e086e21915522ecccac53d55fa1aec5703bd38096db5d746060c0197a64	OmniEditor	
-F	644	4670871	d9483ad11b0f6817931dabe2e3547dddc4a072087ee8e13be97c3cc96660bdbf	app/OmniEditor.jar	
+F	644	4687055	3aa3a40c6fe87aaf98a95d9114b27aeabb6e96d84e5e1119335e160b1f465210	app/OmniEditor.jar	
 F	644	2400	c02756bcd9fa8191bf0fda4451bc018414dd44ee35bf09922c24377a475e4b5a	app/jre/NOTICE	
 F	755	70784	9773d145ea1adce8da70e0f9e87ecddad5446f7e5ac05b44a95cecf902b42cb9	app/jre/bin/java	
 F	755	70872	bfdc95e27056ec899f38f4abf03fb9a608d48634a0d92db1744569a648985747	app/jre/bin/jfr	
@@ -292,7 +292,7 @@ F	644	63160	c22949a1346370cfd85dfe47d807d9df133622dea82afce585e7e8fb3a754757	app
 F	644	94	18d72643c0f6add08abe221684ea4f94c560e307b1a1db1bd2db227c53cdc7e3	app/lib/native/linux-aarch64/libomnieditor_deflate_v1.so.sha256	
 F	644	64864	71aaa9c393f97305e6ac346c7351e11fcb5de12f4fe6bfd8cabf66d285074014	app/lib/native/linux-x86_64/libomnieditor_deflate_v1.so	
 F	644	94	a1861c2dc3bf573a5d8ddbc931241a32656345f2f2451b745f2fd3247501e730	app/lib/native/linux-x86_64/libomnieditor_deflate_v1.so.sha256	
-F	644	4419320	ba73f916aa3df426785202645a8b532eec04a4990e4f2262d27eed54dbd7f37d	app/lib/remote-file-agent.jar	
+F	644	4433935	6023186b8e6898d9a55c2ee521f3eadff6ae323b08406c7702cc1651325f91ee	app/lib/remote-file-agent.jar	
 F	644	64579	0818930dc8d7debb403204611691da58e49d42c50b6ffcfdce02dadb7c3c2b6c	app/lib/slf4j-api-2.0.9.jar	
 F	644	4932	5612367b12bac3eacf4e6ff4e06ce5ba1c83c4d8d6d5e2ea5f924635717a6d83	app/lib/slf4j-nop-2.0.9.jar	
 F	644	300020	c99d9fd66c7c251d881a9cd95089b7c8044c29a1b02983d7036981bd4354ec37	app/lib/snakeyaml-engine-2.10.jar	
@@ -311,6 +311,6 @@ F	644	7651	da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768	app/
 F	644	3627	0a314ac703b5674367370c3c4797eee2e0ebfe43de0f3d28a9f99c7ac0138010	app/licenses/terminal/JEDITERM-README.md	
 F	644	11358	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	app/licenses/terminal/KOTLIN-LICENSE.txt	
 F	644	1154	6fbe2eaf44b193b8a40eed9208f52848572224ad8d7672dd09418aa174847e73	app/licenses/terminal/SLF4J-LICENSE.txt	
-F	644	3	9a92adbc0cee38ef658c71ce1b1bf8c65668f166bfb213644c895ccb1ad07a25	app/release.id	
+F	644	3	238903180cc104ec2c5d8b3f20c5bc61b389ec0a967df8cc208cdc7cd454174f	app/release.id	
 F	644	4356	f77e0f9b5df00f16bbfac10f6ad78777c47f7c60d93f49929ed38de51d9b206c	app/runtimes/manifest.json	
 F	644	131	26df93e41cf5e95219a67402c98afe481076c72aadd15b81bef1c70e67f9a237	app/update.properties	

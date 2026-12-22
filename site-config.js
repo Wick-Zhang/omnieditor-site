@@ -1,17 +1,17 @@
 window.OMNIEDITOR_SITE_CONFIG = {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "downloads": {
-        "windows-x64": "https://github.com/Wick-Zhang/omnieditor-site/releases/download/v1.0.0/OmniEditor-1.0.0-Windows-x64.zip",
-        "macos-arm64": "https://github.com/Wick-Zhang/omnieditor-site/releases/download/v1.0.0/OmniEditor-1.0.0-macOS-AppleSilicon.zip",
-        "macos-x64": "https://github.com/Wick-Zhang/omnieditor-site/releases/download/v1.0.0/OmniEditor-1.0.0-macOS-Intel.zip",
-        "linux-x64": "https://github.com/Wick-Zhang/omnieditor-site/releases/download/v1.0.0/OmniEditor-1.0.0-Linux-x64.zip",
-        "linux-arm64": "https://github.com/Wick-Zhang/omnieditor-site/releases/download/v1.0.0/OmniEditor-1.0.0-Linux-ARM64.zip"
+        "windows-x64": "https://github.com/Wick-Zhang/omnieditor-site/releases/download/v1.0.1/OmniEditor-1.0.1-Windows-x64.zip",
+        "macos-arm64": "https://github.com/Wick-Zhang/omnieditor-site/releases/download/v1.0.1/OmniEditor-1.0.1-macOS-AppleSilicon.zip",
+        "macos-x64": "https://github.com/Wick-Zhang/omnieditor-site/releases/download/v1.0.1/OmniEditor-1.0.1-macOS-Intel.zip",
+        "linux-x64": "https://github.com/Wick-Zhang/omnieditor-site/releases/download/v1.0.1/OmniEditor-1.0.1-Linux-x64.zip",
+        "linux-arm64": "https://github.com/Wick-Zhang/omnieditor-site/releases/download/v1.0.1/OmniEditor-1.0.1-Linux-ARM64.zip"
     },
     "sizes": {
-        "windows-x64": 91922585,
-        "macos-arm64": 84727883,
-        "macos-x64": 86088848,
-        "linux-x64": 89812629,
-        "linux-arm64": 88551385
+        "windows-x64": 91951568,
+        "macos-arm64": 84756621,
+        "macos-x64": 86117595,
+        "linux-x64": 89841375,
+        "linux-arm64": 88580131
     }
 };
