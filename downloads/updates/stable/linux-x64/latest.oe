@@ -1,7 +1,7 @@
-L4rLsxpwbNsa/H8Rka3sUbxIYUAEJy1kfPyUgfiGcz/biI0EPmtGbvZkcnoWIZ77Fg2vyOTA8Vn4BsbputOoAQ==
-OmniEditor/1	stable	linux-x64	10	1.0.1	90189862	0570f74053b997af58c3653da50605ee680bca60ac8e43b9de6b54425223fd8e
+TwIZzNR6Pu+yp3O9Ce3OvkXngvoHf4VNGFwuhDYZExufiwOyqKq6j5dDr4ux01mwcjJ4wtVs6afOZav0ZbDGAA==
+OmniEditor/1	stable	linux-x64	12	1.0.3	89808594	e697025daad6169625b921c9bff80cfedec52d2ee36cab346f073cf6b255ed15
 F	755	14656	9e0e5b6953501bee1d56bb66a1049aa5e310e20af5a4b101ceafb74db1052070	OmniEditor	
-F	644	5035992	0e394e2990e94d4cd12a568192f2e45f82a278ff7aa5a2df3099be9760485d3f	OmniEditor.jar	
+F	644	4669747	06985fe86515df649495eda293a5fc7f6724b490eaaa1d2ea2a27c2775e5a687	OmniEditor.jar	
 F	644	2400	c02756bcd9fa8191bf0fda4451bc018414dd44ee35bf09922c24377a475e4b5a	jre/NOTICE	
 F	755	16912	2c6758fcd55b51cd3b8012ebe712504f722a8a0bbb6209b0fccff25960cd41e9	jre/bin/java	
 F	755	16976	baa60e2f0f77857b7176ee91dac66a5ea256f77a43a8b9c5afc008399e58d564	jre/bin/jfr	
@@ -289,11 +289,11 @@ F	644	116196	c0ff581b985a431f0f66bbaa34cbeee89084b5533e4fdd3d3615a3b390b3c52f	li
 F	644	232385	fb33f60ab43e38653317bbf41a1fec89cbee270c48e53b0b56d1165c00de0e07	lib/joni-2.2.6.jar	
 F	644	1841929	ccb14ff83fabcb11458b798dbc9824748ccdffeec79c9aba789e6ed1cda86b1c	lib/kotlin-stdlib-2.4.0.jar	
 F	644	718995	db51dd8fedb86c0c3f181de036fe8ff876b3b6c98a30d169af7ee612b86fbf67	lib/mina-core-2.2.10.jar	
-F	644	75792	0350c27bea5bdaa7de37cec7952a409947ea025da0b23d50554a13f5ee1144bc	lib/native/linux-aarch64/libomnieditor_deflate_v2.so	
-F	644	94	4c91677ecccda39638403f8137b39e1a36dea355c99af75a6609fcfa2868f5c5	lib/native/linux-aarch64/libomnieditor_deflate_v2.so.sha256	
-F	644	78392	c852dcf2cce8becd851ccd0348cd22673f4a70493634a5302c6e2f1ffbf79426	lib/native/linux-x86_64/libomnieditor_deflate_v2.so	
-F	644	94	f89ac37f1252f061c9304505ee2a38c2987653eec4fbe04f5546f963bdb00015	lib/native/linux-x86_64/libomnieditor_deflate_v2.so.sha256	
-F	644	4439684	dc725d56ede9ab49fea9af21a621c51a0686487930979b9cecd9520c405fd057	lib/remote-file-agent.jar	
+F	644	63160	c22949a1346370cfd85dfe47d807d9df133622dea82afce585e7e8fb3a754757	lib/native/linux-aarch64/libomnieditor_deflate_v1.so	
+F	644	94	18d72643c0f6add08abe221684ea4f94c560e307b1a1db1bd2db227c53cdc7e3	lib/native/linux-aarch64/libomnieditor_deflate_v1.so.sha256	
+F	644	64864	71aaa9c393f97305e6ac346c7351e11fcb5de12f4fe6bfd8cabf66d285074014	lib/native/linux-x86_64/libomnieditor_deflate_v1.so	
+F	644	94	a1861c2dc3bf573a5d8ddbc931241a32656345f2f2451b745f2fd3247501e730	lib/native/linux-x86_64/libomnieditor_deflate_v1.so.sha256	
+F	644	4419049	30dd7af97893a94fd32d69bb9d39081f2d2685c2dbc3c406d1a58013b8c2b862	lib/remote-file-agent.jar	
 F	644	64579	0818930dc8d7debb403204611691da58e49d42c50b6ffcfdce02dadb7c3c2b6c	lib/slf4j-api-2.0.9.jar	
 F	644	4932	5612367b12bac3eacf4e6ff4e06ce5ba1c83c4d8d6d5e2ea5f924635717a6d83	lib/slf4j-nop-2.0.9.jar	
 F	644	300020	c99d9fd66c7c251d881a9cd95089b7c8044c29a1b02983d7036981bd4354ec37	lib/snakeyaml-engine-2.10.jar	
@@ -312,6 +312,6 @@ F	644	7651	da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768	lice
 F	644	3627	0a314ac703b5674367370c3c4797eee2e0ebfe43de0f3d28a9f99c7ac0138010	licenses/terminal/JEDITERM-README.md	
 F	644	11358	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	licenses/terminal/KOTLIN-LICENSE.txt	
 F	644	1154	6fbe2eaf44b193b8a40eed9208f52848572224ad8d7672dd09418aa174847e73	licenses/terminal/SLF4J-LICENSE.txt	
-F	644	3	917df3320d778ddbaa5c5c7742bc4046bf803c36ed2b050f30844ed206783469	release.id	
+F	644	3	a1fb50e6c86fae1679ef3351296fd6713411a08cf8dd1790a4fd05fae8688164	release.id	
 F	644	4356	f77e0f9b5df00f16bbfac10f6ad78777c47f7c60d93f49929ed38de51d9b206c	runtimes/manifest.json	
 F	644	131	26df93e41cf5e95219a67402c98afe481076c72aadd15b81bef1c70e67f9a237	update.properties	

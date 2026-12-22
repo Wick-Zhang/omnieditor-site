@@ -1,7 +1,7 @@
-lQ5dl+ZwS9CAvTdB8qBlWbgW89FR8CyjUKEc0pIZU8owmoHqlH4W568t0wVok7EH/ei7mT7BVz+bMEmHw38/Cw==
-OmniEditor/1	stable	windows-x64	10	1.0.1	92220193	f5b396895d153fe01200a75b011916ae63d5cc93a4615f7e8730f9899c15ec9a
-F	644	53760	2f86bdad5f5a5046dfa7db94ecec24971f379c5b88758f0cb9c68563883768ca	OmniEditor.exe	
-F	644	5035992	0e394e2990e94d4cd12a568192f2e45f82a278ff7aa5a2df3099be9760485d3f	OmniEditor.jar	
+8/pyV2eDQSAR/ifit5iwV+rwOXQZPXxmyCC5ktVrPG9nv5PzP9GJLtGRhTruQAC+gfzFk1XxMYkBJa+D8gslBQ==
+OmniEditor/1	stable	windows-x64	12	1.0.3	91918213	e31a9c411444092fa41749eecfd217bd61a56d6d97d8328bdbd6dd083c71a4f3
+F	644	50176	7e11d0bf818ac713a80c5c426fd0c11b9833ab610c722f00a8eac5b52cbb4a95	OmniEditor.exe	
+F	644	4669747	06985fe86515df649495eda293a5fc7f6724b490eaaa1d2ea2a27c2775e5a687	OmniEditor.jar	
 F	644	241	4ded1a215bf0c2047a57c42a803694819c6055812481cdb091d3c5a542d82807	desktop-runtime.properties	
 F	644	64	a509072c4be31a984abadd44fe742d0e384c45fdfc00c879b00cc87114f1c753	jre/windows-x86_64-jlink-8f650adab6d86e931afd/.complete	
 F	644	32317	8f650adab6d86e931afd126b81fd9c7f2caf49183c7728087be31f9b2a5257e9	jre/windows-x86_64-jlink-8f650adab6d86e931afd/files.sha256	
@@ -349,13 +349,13 @@ F	644	116196	c0ff581b985a431f0f66bbaa34cbeee89084b5533e4fdd3d3615a3b390b3c52f	li
 F	644	232385	fb33f60ab43e38653317bbf41a1fec89cbee270c48e53b0b56d1165c00de0e07	lib/joni-2.2.6.jar	
 F	644	1841929	ccb14ff83fabcb11458b798dbc9824748ccdffeec79c9aba789e6ed1cda86b1c	lib/kotlin-stdlib-2.4.0.jar	
 F	644	718995	db51dd8fedb86c0c3f181de036fe8ff876b3b6c98a30d169af7ee612b86fbf67	lib/mina-core-2.2.10.jar	
-F	644	75792	0350c27bea5bdaa7de37cec7952a409947ea025da0b23d50554a13f5ee1144bc	lib/native/linux-aarch64/libomnieditor_deflate_v2.so	
-F	644	94	4c91677ecccda39638403f8137b39e1a36dea355c99af75a6609fcfa2868f5c5	lib/native/linux-aarch64/libomnieditor_deflate_v2.so.sha256	
-F	644	78392	c852dcf2cce8becd851ccd0348cd22673f4a70493634a5302c6e2f1ffbf79426	lib/native/linux-x86_64/libomnieditor_deflate_v2.so	
-F	644	94	f89ac37f1252f061c9304505ee2a38c2987653eec4fbe04f5546f963bdb00015	lib/native/linux-x86_64/libomnieditor_deflate_v2.so.sha256	
-F	644	51200	93fbd5ec86b62cc57262ab372b504fbb2e8022c100f7ee6d1cf655c2365559dd	lib/native/windows-x86_64/omnieditor_deflate_v2.dll	
-F	644	92	1d9e1ec8fee6bbf91ca82c3ef857e49e8522221605038facd13466742544062c	lib/native/windows-x86_64/omnieditor_deflate_v2.dll.sha256	
-F	644	4439684	dc725d56ede9ab49fea9af21a621c51a0686487930979b9cecd9520c405fd057	lib/remote-file-agent.jar	
+F	644	63160	c22949a1346370cfd85dfe47d807d9df133622dea82afce585e7e8fb3a754757	lib/native/linux-aarch64/libomnieditor_deflate_v1.so	
+F	644	94	18d72643c0f6add08abe221684ea4f94c560e307b1a1db1bd2db227c53cdc7e3	lib/native/linux-aarch64/libomnieditor_deflate_v1.so.sha256	
+F	644	64864	71aaa9c393f97305e6ac346c7351e11fcb5de12f4fe6bfd8cabf66d285074014	lib/native/linux-x86_64/libomnieditor_deflate_v1.so	
+F	644	94	a1861c2dc3bf573a5d8ddbc931241a32656345f2f2451b745f2fd3247501e730	lib/native/linux-x86_64/libomnieditor_deflate_v1.so.sha256	
+F	644	223232	2bf4d5de12146ab1477a5a65e965819ef00e53834ab12ae536c2be685e59d62a	lib/native/windows-x86_64/omnieditor_deflate_v1.dll	
+F	644	92	43c24678221fb4c3494cc4c70f9a7cb8ac654faf3926142b5c41c34e7cd0cd9d	lib/native/windows-x86_64/omnieditor_deflate_v1.dll.sha256	
+F	644	4419049	30dd7af97893a94fd32d69bb9d39081f2d2685c2dbc3c406d1a58013b8c2b862	lib/remote-file-agent.jar	
 F	644	64579	0818930dc8d7debb403204611691da58e49d42c50b6ffcfdce02dadb7c3c2b6c	lib/slf4j-api-2.0.9.jar	
 F	644	4932	5612367b12bac3eacf4e6ff4e06ce5ba1c83c4d8d6d5e2ea5f924635717a6d83	lib/slf4j-nop-2.0.9.jar	
 F	644	300020	c99d9fd66c7c251d881a9cd95089b7c8044c29a1b02983d7036981bd4354ec37	lib/snakeyaml-engine-2.10.jar	
@@ -374,6 +374,6 @@ F	644	7651	da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768	lice
 F	644	3627	0a314ac703b5674367370c3c4797eee2e0ebfe43de0f3d28a9f99c7ac0138010	licenses/terminal/JEDITERM-README.md	
 F	644	11358	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	licenses/terminal/KOTLIN-LICENSE.txt	
 F	644	1154	6fbe2eaf44b193b8a40eed9208f52848572224ad8d7672dd09418aa174847e73	licenses/terminal/SLF4J-LICENSE.txt	
-F	644	3	917df3320d778ddbaa5c5c7742bc4046bf803c36ed2b050f30844ed206783469	release.id	
+F	644	3	a1fb50e6c86fae1679ef3351296fd6713411a08cf8dd1790a4fd05fae8688164	release.id	
 F	644	4356	f77e0f9b5df00f16bbfac10f6ad78777c47f7c60d93f49929ed38de51d9b206c	runtimes/manifest.json	
 F	644	131	26df93e41cf5e95219a67402c98afe481076c72aadd15b81bef1c70e67f9a237	update.properties	

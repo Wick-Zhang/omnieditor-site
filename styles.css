@@ -185,7 +185,7 @@ td:nth-child(4) { width: 47%; }
     .shell { width: min(90%, 620px); }
     header { height: 72px; position: relative; }
     .brand { font-size: 18px; gap: 7px; }
-    .brand img { width: 27px; }
+    .brand img { width: 27px; height: 27px; }
     .features { grid-template-columns: repeat(2, 1fr); gap: 32px; }
     .features article { gap: 6px 12px; }
     .block, #features { padding-block: 44px; }

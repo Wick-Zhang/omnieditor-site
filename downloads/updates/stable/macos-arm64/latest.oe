@@ -1,15 +1,15 @@
-omQ8t/z6xcF6pg/jaz95Q/OJp2IrI8SmJvdDEhjqGIAj0YBvngWGYW/X/3e82zsREemkkfb+zvTtb9utEACiCg==
-OmniEditor/1	stable	macos-arm64	10	1.0.1	85195724	a04c99e3d0d74a983f609e4b5dd0d9fc5f3064166c3fd659ab735667ab2107f8
-F	644	1244	a63133449f37145f070ba6e93371042a21a55ee96bc95a59ceb5e771b67327b3	Contents/Info.plist	
-F	755	69328	474cb1b423af2d2eae993725f4991ec89cfc84d877fad60f8b85dea8ed56a9b3	Contents/MacOS/OmniEditor	
+dpFXJps4HgbemMih9AgBJnMb2Tnao9JWjch45CvhGGybJqHOpQ5SDS+1ZhgWCLU+P7t9Q8yrr8PTxKq7zbhIDQ==
+OmniEditor/1	stable	macos-arm64	12	1.0.3	84726329	983e06340cd89b8e55a945b01ebb11f238dfc5a322e64e873205c1a0cf32795e
+F	644	1244	92ae2a9dd7140ee19eaa08b189fca9eae761682bd1d6ec1507a76f7bcdad55c2	Contents/Info.plist	
+F	755	69328	cd691f455cd75d8770410e7a3f01fab5068ddb62f34f185cba7d5a337b9792e3	Contents/MacOS/OmniEditor	
 F	755	200272	1a2220a0186eed0bf061e381340b9602349398c8d8814d76cf41cb78b060a084	Contents/MacOS/OmniEditor-Java	
 F	644	8	82502191c9484b04d685374f9879a0066069c49b8acae7a04b01d38d07e8eca0	Contents/PkgInfo	
-F	644	235466	4089f11f55d87072942a2830d0200849bcbae8b8824a5123e48c55028a352b4a	Contents/Resources/OmniEditor.icns	
-F	644	58239	9aeee4980614461f16e8dbe7124f529d1f27f01ef7f711594953acb0f6089b6c	Contents/_CodeSignature/CodeResources	
-F	644	273	03daafdcb3d1e1be23c068ad9cc7e6f8c4f5d03014b5fad83ed9512194116c1f	Contents/app/.jpackage.xml	
-F	644	1700	3f6c88732509ce91948e4cf4e5146dbf16e175b84dda08b2bcec9c835d4a9fae	Contents/app/OmniEditor-Java.cfg	
-F	644	1700	3f6c88732509ce91948e4cf4e5146dbf16e175b84dda08b2bcec9c835d4a9fae	Contents/app/OmniEditor.cfg	
-F	644	5035992	0e394e2990e94d4cd12a568192f2e45f82a278ff7aa5a2df3099be9760485d3f	Contents/app/OmniEditor.jar	
+F	644	173690	46bbe8625fe55616af75b9be3163a807c60700a1af90f9517a42bd1dcd923bba	Contents/Resources/OmniEditor.icns	
+F	644	58239	5ec63907a7a5b57a08fb1ea27ef06a18dc4550be4854e56337ca4b41a2bb33f8	Contents/_CodeSignature/CodeResources	
+F	644	273	fac3069a38762f3ab6909545d1ea9f33e538569a2282fdde8f0e80be13410fc3	Contents/app/.jpackage.xml	
+F	644	1700	5db9e4a5275411e57b62e940559b03fc791c993cdb2363e7b88678e9bd3fb282	Contents/app/OmniEditor-Java.cfg	
+F	644	1700	5db9e4a5275411e57b62e940559b03fc791c993cdb2363e7b88678e9bd3fb282	Contents/app/OmniEditor.cfg	
+F	644	4669747	06985fe86515df649495eda293a5fc7f6724b490eaaa1d2ea2a27c2775e5a687	Contents/app/OmniEditor.jar	
 F	644	30651	61666dbce7e42e6c85b43c04fcfb8293a21dcb55b3c80e869270ce42c01a6b35	Contents/app/lib/annotations-24.0.1.jar	
 F	644	1165716	c87f16ed9e5ec61bc94151e9f3646ac44e50cd448121ce84367fa4b7ec7ec1bb	Contents/app/lib/bcpkix-jdk18on-1.84.jar	
 F	644	8919063	64d6c5a6121fcd927152dd182cbed39afe0fda641a970d9bcc0c9cb1858b2731	Contents/app/lib/bcprov-jdk18on-1.84.jar	
@@ -29,13 +29,13 @@ F	644	116196	c0ff581b985a431f0f66bbaa34cbeee89084b5533e4fdd3d3615a3b390b3c52f	Co
 F	644	232385	fb33f60ab43e38653317bbf41a1fec89cbee270c48e53b0b56d1165c00de0e07	Contents/app/lib/joni-2.2.6.jar	
 F	644	1841929	ccb14ff83fabcb11458b798dbc9824748ccdffeec79c9aba789e6ed1cda86b1c	Contents/app/lib/kotlin-stdlib-2.4.0.jar	
 F	644	718995	db51dd8fedb86c0c3f181de036fe8ff876b3b6c98a30d169af7ee612b86fbf67	Contents/app/lib/mina-core-2.2.10.jar	
-F	644	75792	0350c27bea5bdaa7de37cec7952a409947ea025da0b23d50554a13f5ee1144bc	Contents/app/lib/native/linux-aarch64/libomnieditor_deflate_v2.so	
-F	644	94	4c91677ecccda39638403f8137b39e1a36dea355c99af75a6609fcfa2868f5c5	Contents/app/lib/native/linux-aarch64/libomnieditor_deflate_v2.so.sha256	
-F	644	78392	c852dcf2cce8becd851ccd0348cd22673f4a70493634a5302c6e2f1ffbf79426	Contents/app/lib/native/linux-x86_64/libomnieditor_deflate_v2.so	
-F	644	94	f89ac37f1252f061c9304505ee2a38c2987653eec4fbe04f5546f963bdb00015	Contents/app/lib/native/linux-x86_64/libomnieditor_deflate_v2.so.sha256	
-F	755	90224	f81a2ed48e20738c5cf9f39472e95a64567080d167ffe06ec6ae83e1911ed914	Contents/app/lib/native/macos-aarch64/libomnieditor_deflate_v2.dylib	
-F	644	97	93af60db63c4ebc8e4cc2417343311b63f28a90939d6a1cad0814bc69f728d31	Contents/app/lib/native/macos-aarch64/libomnieditor_deflate_v2.dylib.sha256	
-F	644	4439684	dc725d56ede9ab49fea9af21a621c51a0686487930979b9cecd9520c405fd057	Contents/app/lib/remote-file-agent.jar	
+F	644	63160	c22949a1346370cfd85dfe47d807d9df133622dea82afce585e7e8fb3a754757	Contents/app/lib/native/linux-aarch64/libomnieditor_deflate_v1.so	
+F	644	94	18d72643c0f6add08abe221684ea4f94c560e307b1a1db1bd2db227c53cdc7e3	Contents/app/lib/native/linux-aarch64/libomnieditor_deflate_v1.so.sha256	
+F	644	64864	71aaa9c393f97305e6ac346c7351e11fcb5de12f4fe6bfd8cabf66d285074014	Contents/app/lib/native/linux-x86_64/libomnieditor_deflate_v1.so	
+F	644	94	a1861c2dc3bf573a5d8ddbc931241a32656345f2f2451b745f2fd3247501e730	Contents/app/lib/native/linux-x86_64/libomnieditor_deflate_v1.so.sha256	
+F	644	90224	6ec41c3d59714d26a75be4a36e3801155967ae7fbae65afc6399064f3e6d129b	Contents/app/lib/native/macos-aarch64/libomnieditor_deflate_v1.dylib	
+F	644	97	6096d20a2b1a47628e7d467f4c5e150e0cae7a6feb65102fbf7e9c35cd75cab7	Contents/app/lib/native/macos-aarch64/libomnieditor_deflate_v1.dylib.sha256	
+F	644	4419049	30dd7af97893a94fd32d69bb9d39081f2d2685c2dbc3c406d1a58013b8c2b862	Contents/app/lib/remote-file-agent.jar	
 F	644	64579	0818930dc8d7debb403204611691da58e49d42c50b6ffcfdce02dadb7c3c2b6c	Contents/app/lib/slf4j-api-2.0.9.jar	
 F	644	4932	5612367b12bac3eacf4e6ff4e06ce5ba1c83c4d8d6d5e2ea5f924635717a6d83	Contents/app/lib/slf4j-nop-2.0.9.jar	
 F	644	300020	c99d9fd66c7c251d881a9cd95089b7c8044c29a1b02983d7036981bd4354ec37	Contents/app/lib/snakeyaml-engine-2.10.jar	
@@ -54,7 +54,7 @@ F	644	7651	da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768	Cont
 F	644	3627	0a314ac703b5674367370c3c4797eee2e0ebfe43de0f3d28a9f99c7ac0138010	Contents/app/licenses/terminal/JEDITERM-README.md	
 F	644	11358	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	Contents/app/licenses/terminal/KOTLIN-LICENSE.txt	
 F	644	1154	6fbe2eaf44b193b8a40eed9208f52848572224ad8d7672dd09418aa174847e73	Contents/app/licenses/terminal/SLF4J-LICENSE.txt	
-F	644	3	917df3320d778ddbaa5c5c7742bc4046bf803c36ed2b050f30844ed206783469	Contents/app/release.id	
+F	644	3	a1fb50e6c86fae1679ef3351296fd6713411a08cf8dd1790a4fd05fae8688164	Contents/app/release.id	
 F	644	4356	f77e0f9b5df00f16bbfac10f6ad78777c47f7c60d93f49929ed38de51d9b206c	Contents/app/runtimes/manifest.json	
 F	644	131	26df93e41cf5e95219a67402c98afe481076c72aadd15b81bef1c70e67f9a237	Contents/app/update.properties	
 F	644	2400	c02756bcd9fa8191bf0fda4451bc018414dd44ee35bf09922c24377a475e4b5a	Contents/runtime/Contents/Home/NOTICE	
@@ -326,6 +326,6 @@ F	644	19559856	a6f390e6883ce963a26a1e3ebb06d9589370dea8f49c0a0005bd856d08b83091	
 F	644	156397	7a2758084a5dbe418dc9f4360276234dc02a415ca1371b40202de50ad89ef9b7	Contents/runtime/Contents/Home/lib/shaders.metallib	
 F	644	103876	a02e3a23d67255782b11ab81070902235ab564080f0f65ffe2a989cdaa86fe89	Contents/runtime/Contents/Home/lib/tzdb.dat	
 F	644	1346	c78e39433311dd3d042b7419990b087735ceba76d61fa2d682996731bbe7107b	Contents/runtime/Contents/Home/release	
-F	644	850	73bc1e8b85531a1a65b3d37500f61560f3514e7bdedee2dc6d9134c282f834e4	Contents/runtime/Contents/Info.plist	
-F	644	130016	4d0ea2d1486015742faec190aae4885febf41ca6c083ee266a21aee8e780d8f0	Contents/runtime/Contents/MacOS/libjli.dylib	
+F	644	850	70d18213344f5f1ab21dfcc67cb70713fb1fac447bc8c8fbbf3bcbc43e39bcae	Contents/runtime/Contents/Info.plist	
+F	644	130016	0d414c08ed411a6d80a0dd5a60bc89ba4e94bd0b4068cf3b54ffc62a310b95e3	Contents/runtime/Contents/MacOS/libjli.dylib	
 F	644	44782	a8cca9195e33507a902fe8634466d9e5904f11d7b880d58867ce76a071d9f2a9	Contents/runtime/Contents/_CodeSignature/CodeResources	
