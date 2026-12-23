@@ -1,0 +1,3 @@
+97QMxr3hpRa8pEuGAYzb3aNFLcd7iisl0WN9nC/CsjU4LvLkhg/mtCd7ikE7+G2/WD4GkVzn1yRUccQujPyFBQ==
+OmniEditorReleaseText/1	stable	windows-x64	16	1.0.2	911f145917dcd3c427986d5fb3a41dfdee5489904648171c460b11b09d325743
+{"en":"OmniEditor 1.0.2\n\nFixed a problem that prevented files from opening when dragged into the editor with Markdown preview open. You can now drop one or more local files onto the text, line numbers or preview pane to open them.","zh":"OmniEditor 1.0.2\n\n修复了打开 Markdown 预览后，拖入其他文件没有反应的问题。现在可以将一个或多个本地文件直接拖到正文、行号区或预览区打开。"}
